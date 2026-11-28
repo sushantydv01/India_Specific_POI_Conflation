@@ -1,0 +1,350 @@
+{
+  "supervised_lightgbm_T055": {
+    "n": 18,
+    "tp": 12,
+    "fp": 0,
+    "tn": 6,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "brier_score": 2e-05,
+    "ci_precision_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.8241,
+      1.0
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "supervised_lightgbm_pure_human_T055": {
+    "n": 13,
+    "tp": 11,
+    "fp": 0,
+    "tn": 2,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "brier_score": 2e-05,
+    "ci_precision_95": [
+      0.7412,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.7412,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.7719,
+      1.0
+    ],
+    "ci_specificity_95": [
+      0.3424,
+      1.0
+    ]
+  },
+  "rule_based_baseline": {
+    "n": 18,
+    "tp": 10,
+    "fp": 0,
+    "tn": 6,
+    "fn": 2,
+    "accuracy": 0.8889,
+    "precision": 1.0,
+    "recall": 0.8333,
+    "f1": 0.9091,
+    "specificity": 1.0,
+    "brier_score": null,
+    "ci_precision_95": [
+      0.7225,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.552,
+      0.953
+    ],
+    "ci_accuracy_95": [
+      0.672,
+      0.969
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "lexical_jaro_winkler_T70": {
+    "n": 18,
+    "tp": 12,
+    "fp": 0,
+    "tn": 6,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "brier_score": 0.085313,
+    "ci_precision_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.8241,
+      1.0
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "lexical_jaro_winkler_T75": {
+    "n": 18,
+    "tp": 12,
+    "fp": 0,
+    "tn": 6,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "brier_score": 0.085313,
+    "ci_precision_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.8241,
+      1.0
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "lexical_jaro_winkler_T80": {
+    "n": 18,
+    "tp": 12,
+    "fp": 0,
+    "tn": 6,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "brier_score": 0.085313,
+    "ci_precision_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.8241,
+      1.0
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "lexical_jaro_winkler_T85": {
+    "n": 18,
+    "tp": 11,
+    "fp": 0,
+    "tn": 6,
+    "fn": 1,
+    "accuracy": 0.9444,
+    "precision": 1.0,
+    "recall": 0.9167,
+    "f1": 0.9565,
+    "specificity": 1.0,
+    "brier_score": 0.085313,
+    "ci_precision_95": [
+      0.7412,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.6461,
+      0.9851
+    ],
+    "ci_accuracy_95": [
+      0.7424,
+      0.9901
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "lexical_jaro_winkler_T90": {
+    "n": 18,
+    "tp": 10,
+    "fp": 0,
+    "tn": 6,
+    "fn": 2,
+    "accuracy": 0.8889,
+    "precision": 1.0,
+    "recall": 0.8333,
+    "f1": 0.9091,
+    "specificity": 1.0,
+    "brier_score": 0.085313,
+    "ci_precision_95": [
+      0.7225,
+      1.0
+    ],
+    "ci_recall_95": [
+      0.552,
+      0.953
+    ],
+    "ci_accuracy_95": [
+      0.672,
+      0.969
+    ],
+    "ci_specificity_95": [
+      0.6097,
+      1.0
+    ]
+  },
+  "spatial_distance_le10m": {
+    "n": 18,
+    "tp": 8,
+    "fp": 3,
+    "tn": 3,
+    "fn": 4,
+    "accuracy": 0.6111,
+    "precision": 0.7273,
+    "recall": 0.6667,
+    "f1": 0.6957,
+    "specificity": 0.5,
+    "brier_score": null,
+    "ci_precision_95": [
+      0.4344,
+      0.9025
+    ],
+    "ci_recall_95": [
+      0.3906,
+      0.8619
+    ],
+    "ci_accuracy_95": [
+      0.3862,
+      0.7969
+    ],
+    "ci_specificity_95": [
+      0.1876,
+      0.8124
+    ]
+  },
+  "spatial_distance_le15m": {
+    "n": 18,
+    "tp": 12,
+    "fp": 3,
+    "tn": 3,
+    "fn": 0,
+    "accuracy": 0.8333,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8889,
+    "specificity": 0.5,
+    "brier_score": null,
+    "ci_precision_95": [
+      0.5481,
+      0.9295
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.6078,
+      0.9416
+    ],
+    "ci_specificity_95": [
+      0.1876,
+      0.8124
+    ]
+  },
+  "spatial_distance_le25m": {
+    "n": 18,
+    "tp": 12,
+    "fp": 4,
+    "tn": 2,
+    "fn": 0,
+    "accuracy": 0.7778,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571,
+    "specificity": 0.3333,
+    "brier_score": null,
+    "ci_precision_95": [
+      0.505,
+      0.8982
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.5479,
+      0.91
+    ],
+    "ci_specificity_95": [
+      0.0968,
+      0.7
+    ]
+  },
+  "spatial_distance_le50m": {
+    "n": 18,
+    "tp": 12,
+    "fp": 6,
+    "tn": 0,
+    "fn": 0,
+    "accuracy": 0.6667,
+    "precision": 0.6667,
+    "recall": 1.0,
+    "f1": 0.8,
+    "specificity": 0.0,
+    "brier_score": null,
+    "ci_precision_95": [
+      0.4375,
+      0.8372
+    ],
+    "ci_recall_95": [
+      0.7575,
+      1.0
+    ],
+    "ci_accuracy_95": [
+      0.4375,
+      0.8372
+    ],
+    "ci_specificity_95": [
+      0.0,
+      0.3903
+    ]
+  }
+}

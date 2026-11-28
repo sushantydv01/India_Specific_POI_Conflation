@@ -1,0 +1,58 @@
+{
+  "suite": "Independent Bipartite Graph Conflation & Safeguard Integrity Suite",
+  "total_scenarios": 5,
+  "passed_scenarios": 5,
+  "pass_rate": 1.0,
+  "invariants_verified": [
+    "Zero Over-Merging on Contested Clusters (Star Dominance Margin 0.15 Enforced)",
+    "Zero Prohibited ATM-to-Bank Cross-Merges (Classified as FACILITY_ATM)",
+    "Zero Shared Honorific False Merges (Vetoed & Routed to REVIEW)",
+    "100% Source Node Conservation (Singletons Disambiguated)"
+  ],
+  "scenarios": {
+    "SCENARIO_1_CLEAN_ONE_TO_ONE": {
+      "status": "PASSED",
+      "expectation": "EXPECT_RESOLVED_EQUIVALENCE",
+      "details": {
+        "disposition": "ACCEPTED_EQUIVALENCE",
+        "canonical_entities": 1
+      }
+    },
+    "SCENARIO_2_COMPETING_STAR_DOMINANCE": {
+      "status": "PASSED",
+      "expectation": "EXPECT_DOMINANT_MERGE_NO_CORRUPTION",
+      "details": {
+        "dominant_matched": "ov/s2_a",
+        "competing_singleton": "ov/s2_b",
+        "overmerge_prevented": true
+      }
+    },
+    "SCENARIO_3_AMBIGUOUS_STAR_CONTESTED": {
+      "status": "PASSED",
+      "expectation": "EXPECT_ISOLATED_AMBIGUITY_NO_OVERMERGE",
+      "details": {
+        "isolated_as_ambiguous": 3,
+        "unresolved_queue_items": 2,
+        "overmerge_blocked": true
+      }
+    },
+    "SCENARIO_4_ATM_BANK_BRANCH_CONTAINMENT": {
+      "status": "PASSED",
+      "expectation": "EXPECT_FACILITY_ATM_RELATIONSHIP",
+      "details": {
+        "disposition": "PARENT_CHILD",
+        "relationship_type": "FACILITY_ATM",
+        "prohibited_cross_merge_blocked": true
+      }
+    },
+    "SCENARIO_5_SHARED_HONORIFIC_DISJOINT_BRAND": {
+      "status": "PASSED",
+      "expectation": "EXPECT_PROHIBITED_MERGE_ROUTED_TO_REVIEW",
+      "details": {
+        "disposition": "REVIEW",
+        "safeguard_triggered": "SHARED_HONORIFIC_DISJOINT_BRAND",
+        "false_merge_prevented": true
+      }
+    }
+  }
+}
